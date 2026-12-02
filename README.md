@@ -1,33 +1,37 @@
-# PCX Videókártya Árfigyelő (`pcx.hu` -> `ntfy.sh`)
+# PCX Videókártya Figyelő (`pcx.hu` -> `ntfy.sh`)
 
-Automatikus árfigyelő alkalmazás, amely 15 percenként ellenőrzi a **PCX (`pcx.hu/videokartya`)** teljes videókártya kínálatát GitHub Actions segítségével, és **ntfy** push értesítést küld a telefonodra, ha egy termék ára az **előző futáshoz képest** legalább a megadott százalékkal (`DROP_PERCENT`, alapértelmezetten `10%`) csökken.
+Automatikus figyelő alkalmazás, amely 15 percenként ellenőrzi a **PCX (`pcx.hu/videokartya`)** teljes videókártya kínálatát GitHub Actions segítségével, és **ntfy** push értesítést küld a telefonodra két független eseményre:
+
+1. **Áresés figyelő (`PCX Price Monitor`):** ha egy termék ára az **előző futáshoz képest** legalább a megadott százalékkal (`DROP_PERCENT`, alapértelmezetten `10%`) csökken.
+2. **Új videókártya figyelő (`PCX New GPU Monitor`):** ha egy korábban még nem látott videókártya kerül fel a PCX kínálatába.
 
 ## Működés
 
 1. Lekéri a `https://www.pcx.hu/videokartya` kategóriaoldalt (alapból 120 termék egy kérésben).
 2. Kiolvassa a termékek azonosítóját, nevét, linkjét, HUF árát és kosárba tehetőségét.
-3. Összehasonlítja az aktuális árakat a [`data/state.json`](data/state.json) fájlban tárolt **előző futás** áraival.
-4. Ha valamelyik termék ára legalább `DROP_PERCENT`%-kal csökkent, push értesítést küld az `ntfy.sh` csatornára (kattintható terméklinkkel).
-5. Frissíti és visszamenti a `data/state.json` fájlt a repóba a következő futáshoz.
+3. Összehasonlítja az aktuális listát az előző állapottal ([`data/state.json`](data/state.json) az áresés-figyelőhöz, [`data/new_gpu_state.json`](data/new_gpu_state.json) az új termékek figyelőjéhez).
+4. Az első üres futás csak az alapállapotot rögzíti (riasztás nélkül), utána minden változásról kattintható terméklinkes `ntfy.sh` értesítést küld.
 
 ## Beállítás GitHub-on (1 perc)
 
 1. Nyisd meg a repóban: **Settings → Secrets and variables → Actions**.
-2. A **Secrets** fülön hozz létre egy új repository secretet:
-   - **Name:** `NTFY_TOPIC`
-   - **Value:** a saját ntfy csatornád neve (pl. amit a telefonos appban beállítottál)
-3. *(Opcionális)* A **Variables** fülön létrehozhatsz egy `DROP_PERCENT` változót (pl. `10` vagy `15`), ha kódmódosítás nélkül szeretnéd átállítani a küszöböt.
-4. A repó **Actions** fülén ellenőrizd, hogy a workflow-k engedélyezve vannak-e, és a **PCX Price Monitor** workflow-t a **Run workflow** gombbal bármikor kézzel is elindíthatod (itt futásonként is megadhatsz egyedi százalékot).
+2. A **Secrets** fülön vedd fel a két csatornanevet:
+   - **`NTFY_TOPIC`**: az áresés-figyelő ntfy csatornája
+   - **`NTFY_NEW_GPU_TOPIC`**: az új videókártyák ntfy csatornája
+3. *(Opcionális)* A **Variables** fülön létrehozhatsz egy `DROP_PERCENT` változót (pl. `10` vagy `15`), ha kódmódosítás nélkül szeretnéd átállítani az áresési küszöböt.
+4. A repó **Actions** fülén mindkét workflow (**PCX Price Monitor** és **PCX New GPU Monitor**) 15 percenként automatikusan fut, és a **Run workflow** gombbal kézzel is bármikor elindítható.
 
 ## Paraméterek
 
 | Környezeti változó | CLI opció | Alapértelmezett | Leírás |
 | :--- | :--- | :--- | :--- |
-| `DROP_PERCENT` | `--drop-percent` | `10.0` | Minimum ennyi %-os áresés kell az előző futáshoz képest a riasztáshoz. |
-| `NTFY_TOPIC` | `--ntfy-topic` | — | Az `ntfy.sh` csatornanév (titokként javasolt megadni). |
+| `MONITOR_MODE` | `--mode` | `price-drop` | Mód: `price-drop`, `new-gpu` vagy `both`. |
+| `DROP_PERCENT` | `--drop-percent` | `10.0` | Minimum ennyi %-os áresés kell az előző futáshoz képest. |
+| `NTFY_TOPIC` | `--ntfy-topic` | — | Az `ntfy.sh` csatornanév (`price-drop` / `new-gpu` módhoz). |
+| `NTFY_NEW_GPU_TOPIC` | `--new-gpu-ntfy-topic` | — | Külön `ntfy.sh` csatornanév `both` (vagy `new-gpu`) módhoz. |
 | `NTFY_BASE_URL` | `--ntfy-base-url` | `https://ntfy.sh` | Opcionális saját ntfy szerver URL. |
 | `CATEGORY_URLS` | `--urls` | `https://www.pcx.hu/videokartya` | Vesszővel elválasztott PCX kategória URL-ek. |
-| `STATE_FILE` | `--state-file` | `data/state.json` | Az előző árakat tároló JSON fájl útvonala. |
+| `STATE_FILE` | `--state-file` | `data/state.json` (`data/new_gpu_state.json`) | Az állapotfájl útvonala. |
 
 ## Helyi futtatás és tesztelés
 
@@ -35,9 +39,9 @@ Automatikus árfigyelő alkalmazás, amely 15 percenként ellenőrzi a **PCX (`p
 pip install -r requirements.txt
 python -m unittest discover -s tests -v
 
-# Teszt értesítés küldése
+# Áresés-figyelő teszt értesítés
 python main.py --ntfy-topic <csatornanev> --test-notify
 
-# Kézi ellenőrzés 10%-os küszöbbel
-python main.py --ntfy-topic <csatornanev> --drop-percent 10
+# Új videókártya figyelő kézi futtatás
+python main.py --mode new-gpu --ntfy-topic <uj_gpu_csatorna>
 ```

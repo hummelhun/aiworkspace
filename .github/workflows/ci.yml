@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths-ignore:
       - "data/state.json"
+      - "data/new_gpu_state.json"
   pull_request:
     branches: [main]
 
