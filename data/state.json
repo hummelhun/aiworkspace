@@ -2,7 +2,7 @@
   "products": {
     "1063868": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Zotac GeForce RTX3060 12GB GDDR6 Twin Edge ZT-A30600E2-10M",
       "price": 201990,
       "url": "https://www.pcx.hu/zotac-geforce-rtx3060-12gb-gddr6-twin-edge-zt-a30600e2-10m-1063868"
@@ -16,7 +16,7 @@
     },
     "128627": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY RTX A1000 8GB GDDR6 VCNRTXA1000-PB",
       "price": 219890,
       "url": "https://www.pcx.hu/pny-rtx-a1000-8gb-gddr6-vcnrtxa1000-pb-128627"
@@ -44,17 +44,24 @@
     },
     "146509": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Riser Kártya OEM VER 011 PRO PCI-E V011P",
       "price": 3590,
       "url": "https://www.pcx.hu/riser-kartya-oem-ver-011-pro-pci-e-v011p-146509"
     },
     "150170": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS GT 730 2GB GDDR5 videokártya (GT730-4H-SL-2GD5)",
       "price": 42790,
       "url": "https://www.pcx.hu/asus-gt-730-2gb-gddr5-videokartya-gt730-4h-sl-2gd5-150170"
+    },
+    "154379": {
+      "in_stock": true,
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
+      "name": "Inno3D GeForce RTX5060 Ti 16GB X3 OC N506T3-16D7X-191073L",
+      "price": 373490,
+      "url": "https://www.pcx.hu/inno3d-geforce-rtx5060-ti-16gb-x3-oc-n506t3-16d7x-191073l-154379"
     },
     "155728": {
       "in_stock": true,
@@ -72,7 +79,7 @@
     },
     "166481": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gainward GeForce RTX5070 12GB GDDR7 Python III NE75070019K9-GB2050T",
       "price": 394890,
       "url": "https://www.pcx.hu/gainward-geforce-rtx5070-12gb-gddr7-python-iii-ne75070019k9-gb2050t-166481"
@@ -100,21 +107,21 @@
     },
     "175463": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MINISFORUM DEG1 OCuLink grafikus dokkoló",
       "price": 40490,
       "url": "https://www.pcx.hu/minisforum-deg1-oculink-grafikus-dokkolo-175463"
     },
     "180458": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE RX 7600 Gaming OC 8G 8GB GDDR6 videokártya (GV-R76GAMING OC-8GD)",
       "price": 190690,
       "url": "https://www.pcx.hu/gigabyte-rx-7600-gaming-oc-8g-8gb-gddr6-videokartya-gv-r76gaming-oc-8gd-180458"
     },
     "189382": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS ROG Strix Graphics Card Holder 90YE00R0-M0NA00",
       "price": 24590,
       "url": "https://www.pcx.hu/asus-rog-strix-graphics-card-holder-90ye00r0-m0na00-189382"
@@ -128,28 +135,28 @@
     },
     "205344": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Zotac GeForce RTX5080 16GB GDDR7 Solid Core OC ZT-B50800J2-10P",
       "price": 887691,
       "url": "https://www.pcx.hu/zotac-geforce-rtx5080-16gb-gddr7-solid-core-oc-zt-b50800j2-10p-205344"
     },
     "211538": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RX9070 GAMING OC 16G GV-R9070GAMING OC-16GD",
       "price": 372890,
       "url": "https://www.pcx.hu/gigabyte-rx9070-gaming-oc-16g-gv-r9070gaming-oc-16gd-211538"
     },
     "214802": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus RX 9060 XT Dual DUAL-RX9060XT-16G-WHITE 16GB GDDR6 White",
       "price": 302290,
       "url": "https://www.pcx.hu/asus-rx-9060-xt-dual-dual-rx9060xt-16g-white-16gb-gddr6-white-214802"
     },
     "227548": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE Videokártya PCI-Ex16x nVIDIA RTX 5090 32GB DDR7 OC GV-N5090AORUSST ICE-32GD",
       "price": 3770989,
       "url": "https://www.pcx.hu/gigabyte-videokartya-pci-ex16x-nvidia-rtx-5090-32gb-ddr7-oc-gv-n5090aorusst-ice-32gd-227548"
@@ -170,21 +177,21 @@
     },
     "236965": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PowerColor RX 7600 8GB GDDR6 Fighter V2 RX 7600 8G-F/V2",
       "price": 194690,
       "url": "https://www.pcx.hu/powercolor-rx-7600-8gb-gddr6-fighter-v2-rx-7600-8g-f-v2-236965"
     },
     "2447645": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY GeForce RTX5060 TI 16GB DDR7 ARGB OC VCG5060T16TFXXPB1-O",
       "price": 354689,
       "url": "https://www.pcx.hu/pny-geforce-rtx5060-ti-16gb-ddr7-argb-oc-vcg5060t16tfxxpb1-o-2447645"
     },
     "249044": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Dual RTX 3060 V2 OC 12GB GDDR6 videokártya (DUAL-RTX3060-O12G-V2)",
       "price": 211690,
       "url": "https://www.pcx.hu/asus-dual-rtx-3060-v2-oc-12gb-gddr6-videokartya-dual-rtx3060-o12g-v2-249044"
@@ -205,63 +212,63 @@
     },
     "258617": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Prime Radeon RX 9070 XT OC 16GB GDDR6 videokártya PRIME-RX9070XT-O16G",
       "price": 466790,
       "url": "https://www.pcx.hu/asus-prime-radeon-rx-9070-xt-oc-16gb-gddr6-videokartya-prime-rx9070xt-o16g-258617"
     },
     "2587428": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA PALIT NVIDIA RTX5090 GameRock OC 32GB GDDR7 - NE75090S19R5-GB2020G",
       "price": 3662089,
       "url": "https://www.pcx.hu/vga-palit-nvidia-rtx5090-gamerock-oc-32gb-gddr7-ne75090s19r5-gb2020g-2587428"
     },
     "259093": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gainward GeForce RTX 3050 Pegasus 6GB GDDR6 96bit videokártya NE63050018JE-1072E",
       "price": 119790,
       "url": "https://www.pcx.hu/gainward-geforce-rtx-3050-pegasus-6gb-gddr6-96bit-videokartya-ne63050018je-1072e-259093"
     },
     "260103": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "6pin - 8pin PCI-Express átalakító Goobay 93635",
       "price": 889,
       "url": "https://www.pcx.hu/6pin-8pin-pci-express-atalakito-goobay-93635-260103"
     },
     "263280": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE GeForce RTX 5090 GAMING OC 32G GV-N5090GAMING OC-32GD",
       "price": 3940890,
       "url": "https://www.pcx.hu/gigabyte-geforce-rtx-5090-gaming-oc-32g-gv-n5090gaming-oc-32gd-263280"
     },
     "267881": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Sapphire Radeon RX9070 XT 16GB GDDR6 Pure White 11348-02-20G",
       "price": 499990,
       "url": "https://www.pcx.hu/sapphire-radeon-rx9070-xt-16gb-gddr6-pure-white-11348-02-20g-267881"
     },
     "268071": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GeForce MSI GT 710 2GD3H LP",
       "price": 26690,
       "url": "https://www.pcx.hu/geforce-msi-gt-710-2gd3h-lp-268071"
     },
     "270282": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI GeForce RTX 5090 32G GAMING TRIO OC",
       "price": 4171890,
       "url": "https://www.pcx.hu/msi-geforce-rtx-5090-32g-gaming-trio-oc-270282"
     },
     "271102": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC V2 6G (GV-N3050WF2OCV2-6GD)",
       "price": 122591,
       "url": "https://www.pcx.hu/gigabyte-geforce-rtx-3050-windforce-oc-v2-6g-gv-n3050wf2ocv2-6gd-271102"
@@ -275,7 +282,7 @@
     },
     "290807": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI Videokártya PCI-Ex16x nVIDIA RTX 5050 VENTUS 2X 8GB DDR6 OC RTX 5050 8G VENTUS 2X OC",
       "price": 201690,
       "url": "https://www.pcx.hu/msi-videokartya-pci-ex16x-nvidia-rtx-5050-ventus-2x-8gb-ddr6-oc-rtx-5050-8g-ventus-2x-oc-290807"
@@ -289,7 +296,7 @@
     },
     "293528": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Palit GeForce RTX5060Ti 16GB DDR7 Infinity 3 NE7506T019T1-GB2061S",
       "price": 352990,
       "url": "https://www.pcx.hu/palit-geforce-rtx5060ti-16gb-ddr7-infinity-3-ne7506t019t1-gb2061s-293528"
@@ -303,56 +310,56 @@
     },
     "301404": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE Videokártya PCI-Ex16x nVIDIA RTX 5080 16GB DDR7 OC GV-N5080AORUSIF WD-16GD",
       "price": 1065390,
       "url": "https://www.pcx.hu/gigabyte-videokartya-pci-ex16x-nvidia-rtx-5080-16gb-ddr7-oc-gv-n5080aorusif-wd-16gd-301404"
     },
     "303213": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T16:17:58+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA PALIT NVIDIA RTX5070 Infinity 3 12GB GDDR7 - NE75070019K9-GB2050S",
       "price": 409691,
       "url": "https://www.pcx.hu/vga-palit-nvidia-rtx5070-infinity-3-12gb-gddr7-ne75070019k9-gb2050s-303213"
     },
     "3097672": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Inno3D GeForce GT710 2GB GDDR3 N710-1SDV-E3BX",
       "price": 27390,
       "url": "https://www.pcx.hu/inno3d-geforce-gt710-2gb-gddr3-n710-1sdv-e3bx-3097672"
     },
     "313995": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Maxsun Videokártya - nVidia MS-GT710 LP 2G (2048MB, GDDR3, HDMI/VGA/DVI)",
       "price": 22090,
       "url": "https://www.pcx.hu/maxsun-videokartya-nvidia-ms-gt710-lp-2g-2048mb-gddr3-hdmi-vga-dvi-313995"
     },
     "316910": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS GeForce GT 730 Silent 2GB GDDR5 videokártya (GT730-SL-2GD5-BRK)",
       "price": 41791,
       "url": "https://www.pcx.hu/asus-geforce-gt-730-silent-2gb-gddr5-videokartya-gt730-sl-2gd5-brk-316910"
     },
     "319127": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE Videokártya PCI-Ex16x nVIDIA RTX 5080 16GB DDR7 OC GV-N5080AORUS IF-16GD",
       "price": 1065390,
       "url": "https://www.pcx.hu/gigabyte-videokartya-pci-ex16x-nvidia-rtx-5080-16gb-ddr7-oc-gv-n5080aorus-if-16gd-319127"
     },
     "319888": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY NVIDIA RTX PRO 6000 Blackwell Max-Q WS Ed. 96GB GDDR7 24064 CUDA 300W active VCNRTXPRO6000MQ-SB",
       "price": 6951090,
       "url": "https://www.pcx.hu/pny-nvidia-rtx-pro-6000-blackwell-max-q-ws-ed-96gb-gddr7-24064-cuda-300w-active-vcnrtxpro6000mq-sb-319888"
     },
     "320395": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Riser kártya OEM VER 010-X PCI-E V10X",
       "price": 2590,
       "url": "https://www.pcx.hu/riser-kartya-oem-ver-010-x-pci-e-v10x-320395"
@@ -366,14 +373,14 @@
     },
     "330359": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS GT 1030 2GB GDDR5 low profile videokártya (GT1030-2G-BRK)",
       "price": 46290,
       "url": "https://www.pcx.hu/asus-gt-1030-2gb-gddr5-low-profile-videokartya-gt1030-2g-brk-330359"
     },
     "346285": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus PRIME-RX9070-O16G-EVO",
       "price": 384490,
       "url": "https://www.pcx.hu/asus-prime-rx9070-o16g-evo-346285"
@@ -387,7 +394,7 @@
     },
     "352406": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GeForce RTX5060 GigaByte GV-N5060WF2MAX OCV2-8GD PCX vga kártya",
       "price": 224191,
       "url": "https://www.pcx.hu/geforce-rtx5060-gigabyte-gv-n5060wf2max-ocv2-8gd-pcx-vga-kartya-352406"
@@ -408,14 +415,14 @@
     },
     "364352": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS GT710-SL-2GD5-BRK-EVO GF GT710 2GB (90YV0ALA-M0NA00)",
       "price": 24190,
       "url": "https://www.pcx.hu/asus-gt710-sl-2gd5-brk-evo-gf-gt710-2gb-90yv0ala-m0na00-364352"
     },
     "366611": {
       "in_stock": true,
-      "last_seen_at": "2026-12-13T08:13:30+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Zotac GeForce RTX5060 Ti 16GB GDDR7 Twin Edge OC White ZT-B50620Q-10M",
       "price": 410290,
       "url": "https://www.pcx.hu/zotac-geforce-rtx5060-ti-16gb-gddr7-twin-edge-oc-white-zt-b50620q-10m-366611"
@@ -429,7 +436,7 @@
     },
     "370186": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus PRIME-RTX5070-O12G",
       "price": 424890,
       "url": "https://www.pcx.hu/asus-prime-rtx5070-o12g-370186"
@@ -450,14 +457,14 @@
     },
     "393753": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Sapphire Nitro+ AMD Radeon RX 9070 XT 16GB videokártya 11348-01-20G",
       "price": 512590,
       "url": "https://www.pcx.hu/sapphire-nitro-amd-radeon-rx-9070-xt-16gb-videokartya-11348-01-20g-393753"
     },
     "394551": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY RTX A2000E 16GB GDDR6 ADA OEM VCNRTX2000EADA-SB",
       "price": 471590,
       "url": "https://www.pcx.hu/pny-rtx-a2000e-16gb-gddr6-ada-oem-vcnrtx2000eada-sb-394551"
@@ -478,21 +485,21 @@
     },
     "4106703": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA PowerColor AMD RX 9070 XT Red Devil 16GB GDDR6 - RX9070XT 16G-E/OC",
       "price": 493991,
       "url": "https://www.pcx.hu/vga-powercolor-amd-rx-9070-xt-red-devil-16gb-gddr6-rx9070xt-16g-e-oc-4106703"
     },
     "416383": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PowerColor Hellbound AMD RX 9070 XT 16GB GDDR6 256bit PCIe videókártya RX9070XT 16G-L/OC",
       "price": 438690,
       "url": "https://www.pcx.hu/powercolor-hellbound-amd-rx-9070-xt-16gb-gddr6-256bit-pcie-videokartya-rx9070xt-16g-l-oc-416383"
     },
     "422505": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PowerColor Radeon RX 9070 XT 16GB Hellhound Spectral White videokártya (RX9070XT 16G-L/OC/WHITE)",
       "price": 489090,
       "url": "https://www.pcx.hu/powercolor-radeon-rx-9070-xt-16gb-hellhound-spectral-white-videokartya-rx9070xt-16g-l-oc-white-422505"
@@ -506,14 +513,14 @@
     },
     "439131": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Inno3D GeForce RTX5070 12GB GDDR7 X3 OC N50703-12D7X-195064L",
       "price": 433290,
       "url": "https://www.pcx.hu/inno3d-geforce-rtx5070-12gb-gddr7-x3-oc-n50703-12d7x-195064l-439131"
     },
     "439815": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus TUF-RX9070XT-O16G-GAMING",
       "price": 559791,
       "url": "https://www.pcx.hu/asus-tuf-rx9070xt-o16g-gaming-439815"
@@ -534,7 +541,7 @@
     },
     "444533": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Videókártya kiegészítő Jonsbo VC-1 VGA tartó Fekete VC-1 BLACK",
       "price": 4690,
       "url": "https://www.pcx.hu/videokartya-kiegeszito-jonsbo-vc-1-vga-tarto-fekete-vc-1-black-444533"
@@ -548,14 +555,21 @@
     },
     "453948": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RX 9070 XT GV-R9070XTGAMING-16GD videókártya",
       "price": 420390,
       "url": "https://www.pcx.hu/gigabyte-rx-9070-xt-gv-r9070xtgaming-16gd-videokartya-453948"
     },
+    "460696": {
+      "in_stock": true,
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
+      "name": "Gainward GeForce RTX 5060 Ghost OC 8GB GDDR7 128bit videokártya NE75060S19P1-GB2063B",
+      "price": 225490,
+      "url": "https://www.pcx.hu/gainward-geforce-rtx-5060-ghost-oc-8gb-gddr7-128bit-videokartya-ne75060s19p1-gb2063b-460696"
+    },
     "4619310": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Inno3D GeForce RTX5060 Ti 16GB GDDR7 Pro Single Slot N506T1-16D7-19911626",
       "price": 377990,
       "url": "https://www.pcx.hu/inno3d-geforce-rtx5060-ti-16gb-gddr7-pro-single-slot-n506t1-16d7-19911626-4619310"
@@ -569,7 +583,7 @@
     },
     "469724": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE RTX 3060 Gaming OC 8G (Rev. 2.0) 8GB GDDR6 videokártya (GV-N3060GAMING OC-8GD 2.0)",
       "price": 182790,
       "url": "https://www.pcx.hu/gigabyte-rtx-3060-gaming-oc-8g-rev-2-0-8gb-gddr6-videokartya-gv-n3060gaming-oc-8gd-2-0-469724"
@@ -611,14 +625,14 @@
     },
     "485775": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Lian Li GB-002 Graphic Card Anti-Sag Bracket Multi-Ways",
       "price": 3890,
       "url": "https://www.pcx.hu/lian-li-gb-002-graphic-card-anti-sag-bracket-multi-ways-485775"
     },
     "496525": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T16:17:58+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gainward GeForce RTX 5060 Ti Python III 16GB GDDR7 128bit videokártya NE7506T019T1-GB2061T",
       "price": 372890,
       "url": "https://www.pcx.hu/gainward-geforce-rtx-5060-ti-python-iii-16gb-gddr7-128bit-videokartya-ne7506t019t1-gb2061t-496525"
@@ -667,28 +681,28 @@
     },
     "532249": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte GeForce RTX 5070 Gaming OC 12GB GDDR7 videokártya GV-N5070GAMING OC-12GD",
       "price": 401690,
       "url": "https://www.pcx.hu/gigabyte-geforce-rtx-5070-gaming-oc-12gb-gddr7-videokartya-gv-n5070gaming-oc-12gd-532249"
     },
     "538018": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RTX5070 WINDFORCE OC SFF 12G GV-N5070WF3OC-12GD",
       "price": 472490,
       "url": "https://www.pcx.hu/gigabyte-rtx5070-windforce-oc-sff-12g-gv-n5070wf3oc-12gd-538018"
     },
     "542748": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI Videokártya PCI-Ex16x nVIDIA RTX 5070 VENTUS 2X 12GB DDR7 OC RTX 5070 12G VENTUS 2X OC",
       "price": 414990,
       "url": "https://www.pcx.hu/msi-videokartya-pci-ex16x-nvidia-rtx-5070-ventus-2x-12gb-ddr7-oc-rtx-5070-12g-ventus-2x-oc-542748"
     },
     "563028": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Sapphire Radeon RX9070 16GB GDDR6 Nitro+ Gaming OC 11349-01-20G",
       "price": 414090,
       "url": "https://www.pcx.hu/sapphire-radeon-rx9070-16gb-gddr6-nitro-gaming-oc-11349-01-20g-563028"
@@ -702,14 +716,14 @@
     },
     "583772": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gainward GeForce RTX 3060 Python II OC 12GB GDDR6 192bit videokártya NE63060U19K9-PG190V",
       "price": 202790,
       "url": "https://www.pcx.hu/gainward-geforce-rtx-3060-python-ii-oc-12gb-gddr6-192bit-videokartya-ne63060u19k9-pg190v-583772"
     },
     "5919673": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI GeForce RTX 5090 32G VENTUS 3X OC V530-060R",
       "price": 4076790,
       "url": "https://www.pcx.hu/msi-geforce-rtx-5090-32g-ventus-3x-oc-v530-060r-5919673"
@@ -730,35 +744,35 @@
     },
     "598216": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Dual GeForce RTX 5050 OC 8GB GDDR6 videokártya DUAL-RTX5050-O8G",
       "price": 200990,
       "url": "https://www.pcx.hu/asus-dual-geforce-rtx-5050-oc-8gb-gddr6-videokartya-dual-rtx5050-o8g-598216"
     },
     "609128": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY GeForce RTX5060 TI 16GB GDDR7 OC VCG5060T16DFXPB1-O",
       "price": 345890,
       "url": "https://www.pcx.hu/pny-geforce-rtx5060-ti-16gb-gddr7-oc-vcg5060t16dfxpb1-o-609128"
     },
     "609763": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RX9070 GRE GAMING OC 12G GV-R907GREGAMING OC-12GD",
       "price": 326191,
       "url": "https://www.pcx.hu/gigabyte-rx9070-gre-gaming-oc-12g-gv-r907gregaming-oc-12gd-609763"
     },
     "6142224": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RTX5060 TI WINDFORCE MAX OC 16G GV-N506TWF2MAX OC-16GD",
       "price": 375290,
       "url": "https://www.pcx.hu/gigabyte-rtx5060-ti-windforce-max-oc-16g-gv-n506twf2max-oc-16gd-6142224"
     },
     "624927": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T16:17:58+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RTX5070 EAGLE OC SFF 12G GV-N5070EAGLE OC-12GD",
       "price": 399890,
       "url": "https://www.pcx.hu/gigabyte-rtx5070-eagle-oc-sff-12g-gv-n5070eagle-oc-12gd-624927"
@@ -772,7 +786,7 @@
     },
     "631948": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte Radeon RX 9060 XT Gaming OC 16GB GDDR6 videokártya GV-R9060XTGAMING OC-16GD",
       "price": 339790,
       "url": "https://www.pcx.hu/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6-videokartya-gv-r9060xtgaming-oc-16gd-631948"
@@ -786,14 +800,14 @@
     },
     "645741": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 videokártya GV-R9070XTGAMING OC-16GD",
       "price": 424990,
       "url": "https://www.pcx.hu/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-videokartya-gv-r9070xtgaming-oc-16gd-645741"
     },
     "660295": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte GeForce RTX 5060 Ti Gaming OC 16GB GDDR7 128-bit grafikus kártya GV-N506TGAMING OC-16GD",
       "price": 386190,
       "url": "https://www.pcx.hu/gigabyte-geforce-rtx-5060-ti-gaming-oc-16gb-gddr7-128-bit-grafikus-kartya-gv-n506tgaming-oc-16gd-660295"
@@ -821,7 +835,7 @@
     },
     "669189": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA-Gigabyte RTX 5060 Ti Windforce MAX OC 8GB GV-N506TWF2MAX OC-8GD",
       "price": 247291,
       "url": "https://www.pcx.hu/vga-gigabyte-rtx-5060-ti-windforce-max-oc-8gb-gv-n506twf2max-oc-8gd-669189"
@@ -835,14 +849,14 @@
     },
     "673465": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Maxsun Videokártya - nVidia MS-GT710 LP 4G (4096MB, GDDR3, HDMI/VGA/DVI)",
       "price": 24190,
       "url": "https://www.pcx.hu/maxsun-videokartya-nvidia-ms-gt710-lp-4g-4096mb-gddr3-hdmi-vga-dvi-673465"
     },
     "674570": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Video Card NVidia ROG Astral GeForce RTX 5090 BTF OC Edition Gaming Graphics Card (PCIe 5.0, 32GB GDDR7, HDMI/DP 2.1, 3.8-slot, detachable graphics card high power (GC-HPWR) adapter withstand up to 1000W, 4 fans) 90YV0NF0-M0NA00",
       "price": 3346190,
       "url": "https://www.pcx.hu/asus-video-card-nvidia-rog-astral-geforce-rtx-5090-btf-oc-edition-gaming-graphics-card-pcie-5-0-32gb-gddr7-hdmi-dp-2-1-3-8-slot-detachable-graphics-card-high-power-gc-hpwr-adapter-withstand-up-to-1000w-4-fans-90yv0nf0-m0na00-674570"
@@ -856,14 +870,14 @@
     },
     "681656": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI Videokártya PCI-Ex16x nVIDIA RTX 5060 VENTUS 2X 8GB DDR7 OC V1 RTX 5060 8G VENTUS 2X OC V1",
       "price": 222490,
       "url": "https://www.pcx.hu/msi-videokartya-pci-ex16x-nvidia-rtx-5060-ventus-2x-8gb-ddr7-oc-v1-rtx-5060-8g-ventus-2x-oc-v1-681656"
     },
     "68221": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS GT 1030 2GB GDDR5 low profile videokártya (GT1030-SL-2G-BRK)",
       "price": 46290,
       "url": "https://www.pcx.hu/asus-gt-1030-2gb-gddr5-low-profile-videokartya-gt1030-sl-2g-brk-068221"
@@ -877,14 +891,14 @@
     },
     "682984": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Maxsun GeForce GT 730 2GB DDR3 MS-GT730 PH 2G",
       "price": 25991,
       "url": "https://www.pcx.hu/maxsun-geforce-gt-730-2gb-ddr3-ms-gt730-ph-2g-682984"
     },
     "685688": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus Dual GeForce RTX 5060 Ti OC Edition 16GB GDDR7 videokártya DUAL-RTX5060TI-O16G",
       "price": 369490,
       "url": "https://www.pcx.hu/asus-dual-geforce-rtx-5060-ti-oc-edition-16gb-gddr7-videokartya-dual-rtx5060ti-o16g-685688"
@@ -905,7 +919,7 @@
     },
     "697958": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE GT 710 2GB DDR3 videokártya (GV-N710D3-2GL)",
       "price": 25190,
       "url": "https://www.pcx.hu/gigabyte-gt-710-2gb-ddr3-videokartya-gv-n710d3-2gl-697958"
@@ -919,14 +933,14 @@
     },
     "706344": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gainward GeForce RTX 5060 Ghost 8GB GDDR7 128bit videokártya NE75060019P1-GB2063B",
       "price": 220890,
       "url": "https://www.pcx.hu/gainward-geforce-rtx-5060-ghost-8gb-gddr7-128bit-videokartya-ne75060019p1-gb2063b-706344"
     },
     "710795": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASRock RX9060 XT Challenger 16GB OC RX9060XT CL 16GO",
       "price": 299690,
       "url": "https://www.pcx.hu/asrock-rx9060-xt-challenger-16gb-oc-rx9060xt-cl-16go-710795"
@@ -940,14 +954,14 @@
     },
     "720491": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gainward GeForce RTX5060 TI 8GB GDDR7 Ghost NE7506T019P1-GB2062B",
       "price": 239490,
       "url": "https://www.pcx.hu/gainward-geforce-rtx5060-ti-8gb-gddr7-ghost-ne7506t019p1-gb2062b-720491"
     },
     "722277": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA PowerColor AMD RX 9070 GRE Reaper 12GB GDDR6 - RX9070GRE 12G-A",
       "price": 325990,
       "url": "https://www.pcx.hu/vga-powercolor-amd-rx-9070-gre-reaper-12gb-gddr6-rx9070gre-12g-a-722277"
@@ -961,7 +975,7 @@
     },
     "735042": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MinisForum eGPU Dokkoló - DEG2 (Dual OCuLink, PCIE4.04, ATX/SFX, M.2 2280 SSD)",
       "price": 102490,
       "url": "https://www.pcx.hu/minisforum-egpu-dokkolo-deg2-dual-oculink-pcie4-04-atx-sfx-m-2-2280-ssd-735042"
@@ -975,7 +989,7 @@
     },
     "742607": {
       "in_stock": true,
-      "last_seen_at": "2026-12-16T15:49:01+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI Videokártya PCI-Ex16x nVIDIA RTX 5070 VENTUS 2X WHITE 12GB DDR7 OC V532-004R",
       "price": 430091,
       "url": "https://www.pcx.hu/msi-videokartya-pci-ex16x-nvidia-rtx-5070-ventus-2x-white-12gb-ddr7-oc-v532-004r-742607"
@@ -996,14 +1010,14 @@
     },
     "755339": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Videokártya Asus Dual Rtx 5070 12GB Oc (DUAL-RTX5070-O12G)",
       "price": 405889,
       "url": "https://www.pcx.hu/asus-videokartya-asus-dual-rtx-5070-12gb-oc-dual-rtx5070-o12g-755339"
     },
     "758982": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Inno3D GeForce RTX3060 12GB DDR6 Twin X2 (LHR) N30602-12D6-119032AH",
       "price": 202990,
       "url": "https://www.pcx.hu/inno3d-geforce-rtx3060-12gb-ddr6-twin-x2-lhr-n30602-12d6-119032ah-758982"
@@ -1024,21 +1038,21 @@
     },
     "7649858": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "XFX RX9060 XT 16GB GDDR6 Mercury Gaming Edition White OC RX-96TMERCW9",
       "price": 335290,
       "url": "https://www.pcx.hu/xfx-rx9060-xt-16gb-gddr6-mercury-gaming-edition-white-oc-rx-96tmercw9-7649858"
     },
     "766816": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Dual GeForce RTX 3050 6GB - OC Edition GF RTX 3050 - 6 GB 90YV0K60-M0NA00",
       "price": 133789,
       "url": "https://www.pcx.hu/asus-dual-geforce-rtx-3050-6gb-oc-edition-gf-rtx-3050-6-gb-90yv0k60-m0na00-766816"
     },
     "769065": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS NVIDIA Dual GeForce RTX 5060 OC Edition Advanced 8 GB GDDR7 (DUAL-RTX5060-O8G-A) videokártya, PCIe 5.0, 1xHDMI 2.1b, 3xDisplayPort 2.1b 90YV0PS0-M0NA00",
       "price": 219090,
       "url": "https://www.pcx.hu/asus-nvidia-dual-geforce-rtx-5060-oc-edition-advanced-8-gb-gddr7-dual-rtx5060-o8g-a-videokartya-pcie-5-0-1xhdmi-2-1b-3xdisplayport-2-1b-90yv0ps0-m0na00-769065"
@@ -1059,7 +1073,7 @@
     },
     "8022830": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Zotac GeForce RTX5060 8GB GDDR7 AMP ZT-B50600F2-10M",
       "price": 226590,
       "url": "https://www.pcx.hu/zotac-geforce-rtx5060-8gb-gddr7-amp-zt-b50600f2-10m-8022830"
@@ -1073,21 +1087,21 @@
     },
     "8188618": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus PRIME-RTX5050-O8G",
       "price": 219390,
       "url": "https://www.pcx.hu/asus-prime-rtx5050-o8g-8188618"
     },
     "828359": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asrock Radeon RX 9060 XT Steel Legend OC 16GB GDDR6 128-bit grafikus kártya RX9060XT SL 16GO",
       "price": 332990,
       "url": "https://www.pcx.hu/asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6-128-bit-grafikus-kartya-rx9060xt-sl-16go-828359"
     },
     "829167": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Prime Radeon RX 9060 XT OC 16GB GDDR6 videokártya PRIME-RX9060XT-O16G",
       "price": 326290,
       "url": "https://www.pcx.hu/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6-videokartya-prime-rx9060xt-o16g-829167"
@@ -1101,14 +1115,14 @@
     },
     "834593": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI RTX 5060 Ti Ventus nVidia 8GB DDR7 PCIe videókártya RTX 5060 TI 8G VENTUS 2X OC PLUS",
       "price": 256891,
       "url": "https://www.pcx.hu/msi-rtx-5060-ti-ventus-nvidia-8gb-ddr7-pcie-videokartya-rtx-5060-ti-8g-ventus-2x-oc-plus-834593"
     },
     "8362118": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA PALIT NVIDIA RTX5060TI RiTONA 8GB GDDR7 - NE7506TH19P1-B67DR",
       "price": 270690,
       "url": "https://www.pcx.hu/vga-palit-nvidia-rtx5060ti-ritona-8gb-gddr7-ne7506th19p1-b67dr-8362118"
@@ -1122,35 +1136,35 @@
     },
     "855360": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Riser kártya OEM VER 009S PCI-E V009",
       "price": 1990,
       "url": "https://www.pcx.hu/riser-kartya-oem-ver-009s-pci-e-v009-855360"
     },
     "860185": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Dual GeForce RTX 3050 6gb OC DUAL-RTX3050-O6G",
       "price": 135691,
       "url": "https://www.pcx.hu/asus-dual-geforce-rtx-3050-6gb-oc-dual-rtx3050-o6g-860185"
     },
     "8684326": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "HP videókártya NVIDIA RTX A400 4GB 9U277AA",
       "price": 94290,
       "url": "https://www.pcx.hu/hp-videokartya-nvidia-rtx-a400-4gb-9u277aa-8684326"
     },
     "869796": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA Gigabyte GeForce RTX 5060 TI 8GB Aero OC GV-N506TAERO OC-8GD",
       "price": 286390,
       "url": "https://www.pcx.hu/vga-gigabyte-geforce-rtx-5060-ti-8gb-aero-oc-gv-n506taero-oc-8gd-869796"
     },
     "871966": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY RTX PRO 4000 Blackwell 24GB GDDR7 VCNRTXPRO4000-PB",
       "price": 1119789,
       "url": "https://www.pcx.hu/pny-rtx-pro-4000-blackwell-24gb-gddr7-vcnrtxpro4000-pb-871966"
@@ -1164,56 +1178,56 @@
     },
     "876144": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus DUAL-RX7600-O8G-EVO",
       "price": 238190,
       "url": "https://www.pcx.hu/asus-dual-rx7600-o8g-evo-876144"
     },
     "879567": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE Videokártya PCI-Ex16x nVIDIA RTX 3050 8GB DDR6 OC GV-N3050WF2OCV2-8GD",
       "price": 156390,
       "url": "https://www.pcx.hu/gigabyte-videokartya-pci-ex16x-nvidia-rtx-3050-8gb-ddr6-oc-gv-n3050wf2ocv2-8gd-879567"
     },
     "882958": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Video Card NVIDIA Dual GeForce RTX 5060 Ti OC Edition 16GB GDDR7 (DUAL-RTX5060TI-O16G) VGA, PCIe 5.0, 1xHDMI 2.1b, 3xDisplayPort 2.1b 90YV0MH0-M0NA00",
       "price": 382890,
       "url": "https://www.pcx.hu/asus-video-card-nvidia-dual-geforce-rtx-5060-ti-oc-edition-16gb-gddr7-dual-rtx5060ti-o16g-vga-pcie-5-0-1xhdmi-2-1b-3xdisplayport-2-1b-90yv0mh0-m0na00-882958"
     },
     "893343": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "GIGABYTE nVIDIA RTX 5060 8GB DDR7 OC GV-N5060WF2OC-8GD",
       "price": 225290,
       "url": "https://www.pcx.hu/gigabyte-nvidia-rtx-5060-8gb-ddr7-oc-gv-n5060wf2oc-8gd-893343"
     },
     "897596": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY nVIDIA Quadro RTX A400 4GB DDR6 VCNRTXA400-SB",
       "price": 92191,
       "url": "https://www.pcx.hu/pny-nvidia-quadro-rtx-a400-4gb-ddr6-vcnrtxa400-sb-897596"
     },
     "902215": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte RTX5070 EAGLE OC ICE SFF 12G GV-N5070EAGLEOC ICE-12GD",
       "price": 413589,
       "url": "https://www.pcx.hu/gigabyte-rtx5070-eagle-oc-ice-sff-12g-gv-n5070eagleoc-ice-12gd-902215"
     },
     "906638": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Videokártya PCI-Ex16x nVIDIA RTX 5060 Ti 16GB DDR6 OC PRIME-RTX5060TI-O16G",
       "price": 409890,
       "url": "https://www.pcx.hu/asus-videokartya-pci-ex16x-nvidia-rtx-5060-ti-16gb-ddr6-oc-prime-rtx5060ti-o16g-906638"
     },
     "908101": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte GeForce RTX 5050 Gaming OC 8GB GDDR6 128-bit low profile grafikus kártya GV-N5050GAMING OC-8GD",
       "price": 193690,
       "url": "https://www.pcx.hu/gigabyte-geforce-rtx-5050-gaming-oc-8gb-gddr6-128-bit-low-profile-grafikus-kartya-gv-n5050gaming-oc-8gd-908101"
@@ -1227,49 +1241,49 @@
     },
     "916195": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Asus Radeon RX 9060 XT Dual White 16GB GDDR6 128-bit grafikus kártya DUAL-RX9060XT-16G-WHITE",
       "price": 299690,
       "url": "https://www.pcx.hu/asus-radeon-rx-9060-xt-dual-white-16gb-gddr6-128-bit-grafikus-kartya-dual-rx9060xt-16g-white-916195"
     },
     "917871": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "INNO3D GeForce RTX 5060 Ti TWIN X2 NVIDIA 8 GB GDDR7 (N506T2-08D7-193075N)",
       "price": 241891,
       "url": "https://www.pcx.hu/inno3d-geforce-rtx-5060-ti-twin-x2-nvidia-8-gb-gddr7-n506t2-08d7-193075n-917871"
     },
     "922004": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI RTX 5060 Ti 16GD7 VENTUS 2X OC Plus 16G (V535-005R)",
       "price": 361191,
       "url": "https://www.pcx.hu/msi-rtx-5060-ti-16gd7-ventus-2x-oc-plus-16g-v535-005r-922004"
     },
     "925919": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Sapphire Radeon RX9060 XT 16GB GDDR6 Pure 11350-02-20G",
       "price": 317590,
       "url": "https://www.pcx.hu/sapphire-radeon-rx9060-xt-16gb-gddr6-pure-11350-02-20g-925919"
     },
     "926508": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY RTX A400 4GB GDDR6 VCNRTXA400-PB",
       "price": 104790,
       "url": "https://www.pcx.hu/pny-rtx-a400-4gb-gddr6-vcnrtxa400-pb-926508"
     },
     "9321889": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "VGA PowerColor AMD AI PRO R9700 AI PRO R9700 32G-B",
       "price": 938491,
       "url": "https://www.pcx.hu/vga-powercolor-amd-ai-pro-r9700-ai-pro-r9700-32g-b-9321889"
     },
     "935011": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "MSI Videokártya PCI-Ex16x nVIDIA RTX 3050 VENTUS 2X E 6GB DDR6 OC RTX 3050 VENTUS 2X E 6G OC",
       "price": 144090,
       "url": "https://www.pcx.hu/msi-videokartya-pci-ex16x-nvidia-rtx-3050-ventus-2x-e-6gb-ddr6-oc-rtx-3050-ventus-2x-e-6g-oc-935011"
@@ -1283,21 +1297,21 @@
     },
     "951621": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY RTX 4000 20GB GDDR6 ADA (Retail Box) VCNRTX4000ADA-PB",
       "price": 672690,
       "url": "https://www.pcx.hu/pny-rtx-4000-20gb-gddr6-ada-retail-box-vcnrtx4000ada-pb-951621"
     },
     "956502": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "ASUS Videokártya PCI-Ex16x nVIDIA RTX 5060 Ti 8GB DDR7 OC DUAL-RTX5060TI-O8G 90YV0MP2-M0NA00",
       "price": 246790,
       "url": "https://www.pcx.hu/asus-videokartya-pci-ex16x-nvidia-rtx-5060-ti-8gb-ddr7-oc-dual-rtx5060ti-o8g-90yv0mp2-m0na00-956502"
     },
     "961042": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Gigabyte GeForce RTX 5070 Ti Eagle OC 16GB GDDR7 256-bit grafikus kártya GV-N507TEAGLE OC-16GD",
       "price": 648190,
       "url": "https://www.pcx.hu/gigabyte-geforce-rtx-5070-ti-eagle-oc-16gb-gddr7-256-bit-grafikus-kartya-gv-n507teagle-oc-16gd-961042"
@@ -1318,18 +1332,25 @@
     },
     "976080": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "Riser kártya OEM VER 010S PLUS PCI-E V010SPLUS",
       "price": 3790,
       "url": "https://www.pcx.hu/riser-kartya-oem-ver-010s-plus-pci-e-v010splus-976080"
     },
+    "985176": {
+      "in_stock": true,
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
+      "name": "PNY RTX A1000 8GB GDDR6 (OEM) VCNRTXA1000-SB",
+      "price": 213990,
+      "url": "https://www.pcx.hu/pny-rtx-a1000-8gb-gddr6-oem-vcnrtxa1000-sb-985176"
+    },
     "986810": {
       "in_stock": true,
-      "last_seen_at": "2026-12-17T20:41:46+00:00",
+      "last_seen_at": "2026-12-17T23:54:55+00:00",
       "name": "PNY GeForce RTX5080 16GB GDDR7 Overclocked Triple Fan VCG508016TFXPB1-O",
       "price": 883290,
       "url": "https://www.pcx.hu/pny-geforce-rtx5080-16gb-gddr7-overclocked-triple-fan-vcg508016tfxpb1-o-986810"
     }
   },
-  "updated_at": "2026-12-17T20:41:46+00:00"
+  "updated_at": "2026-12-17T23:54:55+00:00"
 }
