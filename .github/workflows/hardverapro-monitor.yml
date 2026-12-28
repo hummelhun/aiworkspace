@@ -1,8 +1,10 @@
 name: HardverApro RTX 50xx Monitor
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
+  # Disabled: hardverapro.hu returns HTTP 503 to GitHub-hosted (Azure) runner IPs.
+  # Re-enable after switching to a self-hosted runner or an allowed host.
+  # schedule:
+  #   - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
