@@ -6,6 +6,10 @@ on:
     paths-ignore:
       - "data/state.json"
       - "data/new_gpu_state.json"
+      - "data/hardverapro_state.json"
+      - "data/hardverapro_daily_stats.json"
+      - "data/hardverapro_daily_stats.csv"
+      - "docs/hardverapro_report.md"
   pull_request:
     branches: [main]
 

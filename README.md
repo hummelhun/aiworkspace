@@ -45,3 +45,37 @@ python main.py --ntfy-topic <csatornanev> --test-notify
 # Új videókártya figyelő kézi futtatás
 python main.py --mode new-gpu --ntfy-topic <uj_gpu_csatorna>
 ```
+
+---
+
+# HardverApró GeForce RTX 50xx napi árstatisztika figyelő
+
+15 percenként végiglapozza a `https://hardverapro.hu/aprok/hardver/videokartya/nvidia/geforce_50xx_sorozat/index.html` kategóriát, kiszűri a torzító hirdetéseket, és napi egyedi hirdetések alapján **összesített és modellenkénti** statisztikát készít (`min`, `medián`, `átlag`, `max`).
+
+## Szűrési szabályok
+- A jegelt (`jegelve` / `uad-status-iced`) hirdetések **nem** számítanak bele.
+- Csak numerikus `Ft` árak maradnak (`Keresem`, `Csere` kizárva).
+- Kiegészítők/szolgáltatások/felvásárlási hirdetések (pl. támasz, kábel, javítás, BGA, WireView) és nem egyértelmű / többmodelles gyűjtőhirdetések kizárva.
+- Globális minimum ár: `100 000 Ft` (`HARDVERAPRO_MIN_PRICE_HUF`).
+- Modellenkénti relatív alsó szűrő: legalább 5 hirdetés esetén a mediánár `60%`-a alatti árak kizárva (`HARDVERAPRO_MIN_MEDIAN_RATIO`).
+
+## Kimenetek és értesítés
+- `data/hardverapro_state.json`: az aktuális `Europe/Budapest` napi egyedi hirdetések állapota.
+- `data/hardverapro_daily_stats.json`: napi történeti statisztikák (`overall` és `by_model`).
+- `data/hardverapro_daily_stats.csv`: táblázatos napi export (`ALL` + modellenként).
+- `docs/hardverapro_report.md`: automatikusan generált Markdown összefoglaló.
+- **GitHub Actions workflow:** `.github/workflows/hardverapro-monitor.yml` (15 percenként).
+- **Napi push értesítés (`ntfy.sh`):** vedd fel a `NTFY_HARDVERAPRO_TOPIC` secretet, és naponta egyszer (alapértelmezetten `20:00` után, `HARDVERAPRO_SUMMARY_HOUR`) küld összefoglalót.
+
+## Helyi futtatás
+```bash
+# Dry-run (fájlok mentése és értesítés nélkül)
+python hardverapro_main.py --dry-run
+
+# Teljes futtatás teszt értesítés nélkül
+python hardverapro_main.py --no-notify
+
+# Napi összefoglaló azonnali elküldése
+python hardverapro_main.py --ntfy-topic <csatornanev> --send-summary-now
+```
+
